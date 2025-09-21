@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Career Compass — expert career counselling for students and professionals. Assessments, resume help, interview prep, and personalized plans." />
+  <title>Career Compass — Career Counselling</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root { --accent: #16a34a; --primary: #1e3a8a; }
+    body { font-family: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
+    /* small visual tweaks */
+    .hero-bg { background-image: linear-gradient(180deg, rgba(14,42,70,0.65), rgba(14,42,70,0.65)), url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1600&q=60'); background-size: cover; background-position: center; }
+    .testimonial-card { background: linear-gradient(180deg, rgba(255,255,255,0.96), rgba(255,255,255,0.96)); }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- NAVBAR -->
+  <header class="bg-white shadow-sm sticky top-0 z-30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center py-4">
+        <a href="#" class="flex items-center gap-3">
+          <svg class="w-9 h-9 text-primary-600" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="12" cy="12" r="10" fill="#1e3a8a" />
+            <path d="M7 12h10" stroke="white" stroke-width="2" stroke-linecap="round" />
+            <path d="M12 7v10" stroke="white" stroke-width="2" stroke-linecap="round" />
+          </svg>
+          <span class="font-extrabold text-lg text-slate-800">Career Compass</span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-8 text-sm" aria-label="Main navigation">
+          <a href="#about" class="hover:text-sky-600">About</a>
+          <a href="#services" class="hover:text-sky-600">Services</a>
+          <a href="#process" class="hover:text-sky-600">How It Works</a>
+          <a href="#testimonials" class="hover:text-sky-600">Success Stories</a>
+          <a href="#pricing" class="hover:text-sky-600">Pricing</a>
+          <a href="#faqs" class="hover:text-sky-600">FAQs</a>
+          <a href="#contact" class="hover:text-sky-600">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="#contact" class="hidden sm:inline-block px-4 py-2 rounded-md bg-[color:var(--primary)] text-white text-sm font-medium shadow hover:bg-blue-700">Book Consultation</a>
+
+          <!-- Mobile menu button -->
+          <button id="mobileBtn" class="md:hidden p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-sky-400" aria-label="Open menu">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8h16M4 16h16"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile nav -->
+    <div id="mobileNav" class="md:hidden hidden border-t">
+      <div class="px-4 pb-4 pt-2 space-y-2">
+        <a href="#about" class="block px-2 py-2 rounded hover:bg-gray-100">About</a>
+        <a href="#services" class="block px-2 py-2 rounded hover:bg-gray-100">Services</a>
+        <a href="#process" class="block px-2 py-2 rounded hover:bg-gray-100">How It Works</a>
+        <a href="#testimonials" class="block px-2 py-2 rounded hover:bg-gray-100">Success Stories</a>
+        <a href="#pricing" class="block px-2 py-2 rounded hover:bg-gray-100">Pricing</a>
+        <a href="#faqs" class="block px-2 py-2 rounded hover:bg-gray-100">FAQs</a>
+        <a href="#contact" class="block px-2 py-2 rounded hover:bg-gray-100">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <section class="hero-bg text-white">
+      <div class="max-w-7xl mx-auto px-6 py-20 lg:py-28">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+          <div>
+            <p class="inline-block bg-white/10 text-white/90 px-3 py-1 rounded-full text-sm mb-4">Personalized career guidance</p>
+            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight">Navigate Your Future with <span class="text-[color:var(--accent)]">Career Compass</span></h1>
+            <p class="mt-4 text-lg max-w-xl">Expert career counselling to help students and professionals make confident, informed choices for a brighter tomorrow — assessments, resume help, interview prep, and long-term planning.</p>
+
+            <div class="mt-6 flex flex-wrap gap-3">
+              <a href="#contact" class="inline-flex items-center px-5 py-3 bg-[color:var(--primary)] text-white rounded-md shadow hover:bg-blue-700">Start Your Journey</a>
+              <a href="#services" class="inline-flex items-center px-5 py-3 bg-white/90 text-slate-800 rounded-md shadow hover:bg-white">Explore Services</a>
+            </div>
+
+            <ul class="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-3 text-sm">
+              <li class="flex items-center gap-3"><svg class="w-5 h-5 text-white/90" viewBox="0 0 20 20" fill="currentColor"><path d="M16.707 5.293a1 1 0 00-1.414 0L8 12.586 4.707 9.293a1 1 0 10-1.414 1.414l4 4a1 1 0 001.414 0l8-8a1 1 0 000-1.414z"/></svg> Personalized roadmaps</li>
+              <li class="flex items-center gap-3"><svg class="w-5 h-5 text-white/90" viewBox="0 0 20 20" fill="currentColor"><path d="M2 11a1 1 0 011-1h2a1 1 0 110 2H4v3a1 1 0 01-2 0v-4zM13 4a1 1 0 012 0v4h1a1 1 0 110 2h-1v4a1 1 0 11-2 0V6a1 1 0 010-2z"/></svg> Resume & interview help</li>
+              <li class="flex items-center gap-3"><svg class="w-5 h-5 text-white/90" viewBox="0 0 20 20" fill="currentColor"><path d="M9 2a1 1 0 00-1 1v1H6a1 1 0 100 2h2v1a1 1 0 102 0V6h2a1 1 0 100-2h-2V3a1 1 0 00-1-1z"/></svg> Online & in-person sessions</li>
+            </ul>
+          </div>
+
+          <!-- image card -->
+          <div class="hidden lg:block">
+            <div class="rounded-2xl overflow-hidden shadow-xl">
+              <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=60" alt="Career guidance" class="w-full h-full object-cover" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="max-w-7xl mx-auto px-6 py-16">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+        <div class="lg:col-span-2">
+          <h2 class="text-2xl font-bold">Why Career Compass?</h2>
+          <p class="mt-4 text-gray-600 max-w-2xl">At Career Compass we combine evidence-based career assessments with one-on-one coaching to create a customized, actionable career plan. Whether you're a student choosing a major, a fresh graduate entering the job market, or a professional planning a pivot — we're here to guide you every step of the way.</p>
+
+          <div class="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div class="p-4 bg-white rounded-lg shadow-sm">
+              <h3 class="font-semibold">Personalized Guidance</h3>
+              <p class="mt-2 text-sm text-gray-500">Tailored plans based on aptitude, interests, and market trends.</p>
+            </div>
+            <div class="p-4 bg-white rounded-lg shadow-sm">
+              <h3 class="font-semibold">Proven Success</h3>
+              <p class="mt-2 text-sm text-gray-500">Clients secure admissions, internships and job placements with confidence.</p>
+            </div>
+            <div class="p-4 bg-white rounded-lg shadow-sm">
+              <h3 class="font-semibold">Expert Mentorship</h3>
+              <p class="mt-2 text-sm text-gray-500">Experienced counsellors and industry mentors provide real-world insight.</p>
+            </div>
+          </div>
+        </div>
+
+        <aside class="bg-white p-6 rounded-lg shadow-sm">
+          <h4 class="font-semibold">Quick Facts</h4>
+          <ul class="mt-4 space-y-3 text-sm text-gray-600">
+            <li><strong>Sessions:</strong> Online & In-person</li>
+            <li><strong>Duration:</strong> 45–60 minutes / session</li>
+            <li><strong>Language:</strong> English, Hindi (on request)</li>
+            <li><strong>Payment:</strong> UPI / Card / Bank Transfer</li>
+          </ul>
+          <a href="#contact" class="mt-6 inline-block w-full text-center px-4 py-2 bg-[color:var(--accent)] text-white rounded-md">Book a Free Consultation</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="bg-white/60 py-12">
+      <div class="max-w-7xl mx-auto px-6">
+        <h2 class="text-2xl font-bold text-slate-800">Services</h2>
+        <p class="mt-2 text-gray-600 max-w-2xl">Comprehensive offerings to support every stage of career development.</p>
+
+        <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <article class="p-6 bg-white rounded-lg shadow-sm">
+            <h3 class="font-semibold">Career Assessments</h3>
+            <p class="mt-2 text-sm text-gray-600">Psychometric & interest assessments to discover strengths and career fits.</p>
+          </article>
+          <article class="p-6 bg-white rounded-lg shadow-sm">
+            <h3 class="font-semibold">Resume & CV Building</h3>
+            <p class="mt-2 text-sm text-gray-600">Industry-aligned resumes that highlight impact and potential.</p>
+          </article>
+          <article class="p-6 bg-white rounded-lg shadow-sm">
+            <h3 class="font-semibold">Interview Preparation</h3>
+            <p class="mt-2 text-sm text-gray-600">Mock interviews, feedback, and strategies to boost performance.</p>
+          </article>
+          <article class="p-6 bg-white rounded-lg shadow-sm">
+            <h3 class="font-semibold">Job Search Guidance</h3>
+            <p class="mt-2 text-sm text-gray-600">Optimized job search techniques, networking guidance, and applications support.</p>
+          </article>
+          <article class="p-6 bg-white rounded-lg shadow-sm">
+            <h3 class="font-semibold">Career Shift Planning</h3>
+            <p class="mt-2 text-sm text-gray-600">Transition plans for professionals seeking a new path or industry.</p>
+          </article>
+          <article class="p-6 bg-white rounded-lg shadow-sm">
+            <h3 class="font-semibold">Mentorship & Ongoing Support</h3>
+            <p class="mt-2 text-sm text-gray-600">Long-term mentoring and follow-up to ensure progress and accountability.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section id="process" class="max-w-7xl mx-auto px-6 py-16">
+      <h2 class="text-2xl font-bold">How It Works</h2>
+      <p class="mt-2 text-gray-600 max-w-2xl">A simple, proven process to move you from uncertainty to clarity.</p>
+
+      <div class="mt-8 grid grid-cols-1 sm:grid-cols-5 gap-6 items-start">
+        <div class="sm:col-span-1">
+          <div class="p-4 bg-white rounded-lg shadow-sm text-center">
+            <div class="text-2xl font-bold text-[color:var(--primary)]">1</div>
+            <h4 class="mt-2 font-semibold">Consultation</h4>
+            <p class="text-sm text-gray-500 mt-1">Understand needs and goals.</p>
+          </div>
+        </div>
+        <div class="sm:col-span-1">
+          <div class="p-4 bg-white rounded-lg shadow-sm text-center">
+            <div class="text-2xl font-bold text-[color:var(--primary)]">2</div>
+            <h4 class="mt-2 font-semibold">Assessment</h4>
+            <p class="text-sm text-gray-500 mt-1">Aptitude & interest tests.</p>
+          </div>
+        </div>
+        <div class="sm:col-span-1">
+          <div class="p-4 bg-white rounded-lg shadow-sm text-center">
+            <div class="text-2xl font-bold text-[color:var(--primary)]">3</div>
+            <h4 class="mt-2 font-semibold">Plan</h4>
+            <p class="text-sm text-gray-500 mt-1">Personalized career roadmap.</p>
+          </div>
+        </div>
+        <div class="sm:col-span-1">
+          <div class="p-4 bg-white rounded-lg shadow-sm text-center">
+            <div class="text-2xl font-bold text-[color:var(--primary)]">4</div>
+            <h4 class="mt-2 font-semibold">Coaching</h4>
+            <p class="text-sm text-gray-500 mt-1">Skill-building & interview prep.</p>
+          </div>
+        </div>
+        <div class="sm:col-span-1">
+          <div class="p-4 bg-white rounded-lg shadow-sm text-center">
+            <div class="text-2xl font-bold text-[color:var(--primary)]">5</div>
+            <h4 class="mt-2 font-semibold">Support</h4>
+            <p class="text-sm text-gray-500 mt-1">Follow-ups & mentorship.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" class="bg-gradient-to-b from-white to-gray-50 py-16">
+      <div class="max-w-7xl mx-auto px-6">
+        <h2 class="text-2xl font-bold">Success Stories</h2>
+        <p class="mt-2 text-gray-600">Real results from learners and professionals we guided.</p>
+
+        <div class="mt-8 relative">
+          <div id="testimonialsTrack" class="flex gap-6 overflow-hidden">
+            <!-- testimonial 1 -->
+            <figure class="min-w-[320px] max-w-lg p-6 rounded-xl testimonial-card shadow">
+              <blockquote class="text-gray-800">“Career Compass helped me identify a career I love — I secured an internship at a top firm within two months.”</blockquote>
+              <figcaption class="mt-4 flex items-center gap-3">
+                <img class="w-10 h-10 rounded-full" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=60" alt="">
+                <div>
+                  <div class="font-semibold">Riya S.</div>
+                  <div class="text-sm text-gray-500">BBA graduate — Intern placement</div>
+                </div>
+              </figcaption>
+            </figure>
+
+            <!-- testimonial 2 -->
+            <figure class="min-w-[320px] max-w-lg p-6 rounded-xl testimonial-card shadow">
+              <blockquote class="text-gray-800">“The resume and interview coaching was practical and focused. I felt prepared and confident in interviews.”</blockquote>
+              <figcaption class="mt-4 flex items-center gap-3">
+                <img class="w-10 h-10 rounded-full" src="https://images.unsplash.com/photo-1545996124-1b1c2b47f1d4?auto=format&fit=crop&w=200&q=60" alt="">
+                <div>
+                  <div class="font-semibold">Aman K.</div>
+                  <div class="text-sm text-gray-500">Software Engineer — New Job</div>
+                </div>
+              </figcaption>
+            </figure>
+
+            <!-- testimonial 3 -->
+            <figure class="min-w-[320px] max-w-lg p-6 rounded-xl testimonial-card shadow">
+              <blockquote class="text-gray-800">“I switched careers with a clear transition plan — the mentorship made it manageable.”</blockquote>
+              <figcaption class="mt-4 flex items-center gap-3">
+                <img class="w-10 h-10 rounded-full" src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?auto=format&fit=crop&w=200&q=60" alt="">
+                <div>
+                  <div class="font-semibold">Priya M.</div>
+                  <div class="text-sm text-gray-500">Marketing to Data Analyst — Career pivot</div>
+                </div>
+              </figcaption>
+            </figure>
+          </div>
+
+          <!-- controls -->
+          <div class="flex gap-2 mt-6 justify-center">
+            <button id="prevTest" class="px-3 py-1 rounded bg-white shadow hover:bg-gray-50">Prev</button>
+            <button id="nextTest" class="px-3 py-1 rounded bg-[color:var(--primary)] text-white hover:bg-blue-700">Next</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing" class="max-w-7xl mx-auto px-6 py-16">
+      <h2 class="text-2xl font-bold">Pricing</h2>
+      <p class="mt-2 text-gray-600">Simple packages — transparent pricing. Custom plans available on request.</p>
+
+      <div class="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-6">
+        <div class="p-6 bg-white rounded-lg shadow-sm">
+          <h3 class="text-lg font-semibold">Starter</h3>
+          <p class="mt-2 text-sm text-gray-500">1 session + basic assessment</p>
+          <div class="mt-4 text-2xl font-bold">₹2,499</div>
+          <ul class="mt-4 text-sm space-y-2 text-gray-600">
+            <li>45-minute session</li>
+            <li>Basic report & follow-up email</li>
+          </ul>
+          <a href="#contact" class="mt-6 inline-block px-4 py-2 bg-[color:var(--accent)] text-white rounded-md">Book Now</a>
+        </div>
+
+        <div class="p-6 bg-white rounded-lg shadow-sm border-2 border-[color:var(--primary)]">
+          <h3 class="text-lg font-semibold">Professional</h3>
+          <p class="mt-2 text-sm text-gray-500">3 sessions + resume & mock interview</p>
+          <div class="mt-4 text-2xl font-bold">₹7,499</div>
+          <ul class="mt-4 text-sm space-y-2 text-gray-600">
+            <li>3 x 60-minute sessions</li>
+            <li>Resume review & 1 mock interview</li>
+            <li>Priority scheduling</li>
+          </ul>
+          <a href="#contact" class="mt-6 inline-block px-4 py-2 bg-[color:var(--primary)] text-white rounded-md">Book Now</a>
+        </div>
+
+        <div class="p-6 bg-white rounded-lg shadow-sm">
+          <h3 class="text-lg font-semibold">Premium</h3>
+          <p class="mt-2 text-sm text-gray-500">End-to-end plan + 5+ coaching sessions</p>
+          <div class="mt-4 text-2xl font-bold">₹14,999</div>
+          <ul class="mt-4 text-sm space-y-2 text-gray-600">
+            <li>Comprehensive plan & 5+ sessions</li>
+            <li>Ongoing mentorship</li>
+            <li>Interview prep & application support</li>
+          </ul>
+          <a href="#contact" class="mt-6 inline-block px-4 py-2 bg-[color:var(--accent)] text-white rounded-md">Book Now</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQs -->
+    <section id="faqs" class="bg-white/60 py-12">
+      <div class="max-w-3xl mx-auto px-6">
+        <h2 class="text-2xl font-bold">Frequently Asked Questions</h2>
+        <div class="mt-6 space-y-4">
+          <details class="p-4 bg-white rounded-lg shadow-sm">
+            <summary class="font-semibold cursor-pointer">Is counselling available online?</summary>
+            <div class="mt-2 text-sm text-gray-600">Yes — we offer both online and in-person sessions depending on availability and location.</div>
+          </details>
+
+          <details class="p-4 bg-white rounded-lg shadow-sm">
+            <summary class="font-semibold cursor-pointer">Do you help with study abroad guidance?</summary>
+            <div class="mt-2 text-sm text-gray-600">Yes — we provide guidance on course selection, universities, SOPs, and application strategies for study abroad seekers.</div>
+          </details>
+
+          <details class="p-4 bg-white rounded-lg shadow-sm">
+            <summary class="font-semibold cursor-pointer">How long before I see results?</summary>
+            <div class="mt-2 text-sm text-gray-600">Timelines vary by goals — some clients get clarity after one session; others benefit from a multi-session plan over several months.</div>
+          </details>
+
+          <details class="p-4 bg-white rounded-lg shadow-sm">
+            <summary class="font-semibold cursor-pointer">What languages do you support?</summary>
+            <div class="mt-2 text-sm text-gray-600">We primarily operate in English; Hindi sessions are available on request.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="max-w-7xl mx-auto px-6 py-16">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
+        <div>
+          <h2 class="text-2xl font-bold">Get in touch</h2>
+          <p class="mt-2 text-gray-600">Ready to start? Book a free consultation and let Career Compass help you take the next step.</p>
+
+          <div class="mt-6 space-y-4">
+            <div class="flex items-start gap-3">
+              <svg class="w-6 h-6 text-[color:var(--primary)]" fill="currentColor" viewBox="0 0 24 24"><path d="M2 6.5A2.5 2.5 0 014.5 4h15A2.5 2.5 0 0122 6.5v11A2.5 2.5 0 0119.5 20h-15A2.5 2.5 0 012 17.5v-11zM4.5 6a.5.5 0 00-.5.5V8l7.5 4.5L19.5 8V6.5a.5.5 0 00-.5-.5h-15z"/></svg>
+              <div>
+                <div class="font-semibold">hello@careercompass.example</div>
+                <div class="text-sm text-gray-500">We reply within 24 hours.</div>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <svg class="w-6 h-6 text-[color:var(--primary)]" fill="currentColor" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h2a1 1 0 011 1v0a1 1 0 01-1 1H6v12h2a1 1 0 011 1v0a1 1 0 01-1 1H5a2 2 0 01-2-2V5zM14 3h4a2 2 0 012 2v2a1 1 0 01-1 1h-4v12h2a1 1 0 011 1v0a1 1 0 01-1 1h-2a2 2 0 01-2-2V5a2 2 0 012-2z"/></svg>
+              <div>
+                <div class="font-semibold">+91 98765 43210</div>
+                <div class="text-sm text-gray-500">Available 9am — 6pm IST</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-6">
+            <p class="text-sm text-gray-500">Follow us</p>
+            <div class="mt-3 flex gap-3">
+              <a href="#" class="text-gray-600 hover:text-sky-600">LinkedIn</a>
+              <a href="#" class="text-gray-600 hover:text-pink-600">Instagram</a>
+            </div>
+          </div>
+        </div>
+
+        <form id="contactForm" class="bg-white p-6 rounded-lg shadow-sm" onsubmit="handleSubmit(event)">
+          <label class="block">
+            <span class="text-sm font-medium">Full name</span>
+            <input required name="name" class="mt-1 block w-full rounded-md border-gray-200 shadow-sm focus:ring-[color:var(--primary)] focus:border-[color:var(--primary)]" placeholder="Your name">
+          </label>
+
+          <label class="block mt-4">
+            <span class="text-sm font-medium">Email</span>
+            <input required type="email" name="email" class="mt-1 block w-full rounded-md border-gray-200 shadow-sm focus:ring-[color:var(--primary)] focus:border-[color:var(--primary)]" placeholder="you@example.com">
+          </label>
+
+          <label class="block mt-4">
+            <span class="text-sm font-medium">Phone (optional)</span>
+            <input name="phone" class="mt-1 block w-full rounded-md border-gray-200 shadow-sm focus:ring-[color:var(--primary)] focus:border-[color:var(--primary)]" placeholder="+91 98765 43210">
+          </label>
+
+          <label class="block mt-4">
+            <span class="text-sm font-medium">Message</span>
+            <textarea required name="message" rows="4" class="mt-1 block w-full rounded-md border-gray-200 shadow-sm focus:ring-[color:var(--primary)] focus:border-[color:var(--primary)]" placeholder="Tell us briefly what you need"></textarea>
+          </label>
+
+          <div class="mt-4 flex items-center gap-3">
+            <button type="submit" class="px-4 py-2 bg-[color:var(--primary)] text-white rounded-md">Send message</button>
+            <span id="formNotice" class="text-sm text-gray-500">We'll get back within 24 hours.</span>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-white border-t mt-8">
+    <div class="max-w-7xl mx-auto px-6 py-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+      <div class="flex items-center gap-3">
+        <svg class="w-9 h-9 text-[color:var(--primary)]" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#1e3a8a"/><path d="M7 12h10" stroke="white" stroke-width="2" stroke-linecap="round"/><path d="M12 7v10" stroke="white" stroke-width="2" stroke-linecap="round"/></svg>
+        <div>
+          <div class="font-semibold">Career Compass</div>
+          <div class="text-sm text-gray-500">Copyright © Career Compass 2025</div>
+        </div>
+      </div>
+
+      <nav class="flex gap-4 text-sm">
+        <a href="#about" class="hover:text-sky-600">About</a>
+        <a href="#pricing" class="hover:text-sky-600">Pricing</a>
+        <a href="#faqs" class="hover:text-sky-600">FAQs</a>
+        <a href="#contact" class="hover:text-sky-600">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    // Mobile nav toggle
+    const mobileBtn = document.getElementById('mobileBtn');
+    const mobileNav = document.getElementById('mobileNav');
+    mobileBtn.addEventListener('click', () => mobileNav.classList.toggle('hidden'));
+
+    // Basic testimonials slider (manual)
+    const track = document.getElementById('testimonialsTrack');
+    const prevBtn = document.getElementById('prevTest');
+    const nextBtn = document.getElementById('nextTest');
+    let tIndex = 0;
+    function updateTestimonials() {
+      const cardWidth = track.querySelector('figure').offsetWidth + 24; // approximate gap
+      track.style.transform = 'translateX(' + (-tIndex * cardWidth) + 'px)';
+    }
+    nextBtn.addEventListener('click', () => {
+      const total = track.querySelectorAll('figure').length;
+      tIndex = Math.min(tIndex + 1, total - 1);
+      updateTestimonials();
+    });
+    prevBtn.addEventListener('click', () => {
+      tIndex = Math.max(tIndex - 1, 0);
+      updateTestimonials();
+    });
+    window.addEventListener('resize', updateTestimonials);
+
+    // Contact form handler (mock)
+    function handleSubmit(e) {
+      e.preventDefault();
+      const formNotice = document.getElementById('formNotice');
+      formNotice.textContent = 'Thanks — your message was sent (demo). We will contact you soon.';
+      e.target.reset();
+      setTimeout(() => formNotice.textContent = "We'll get back within 24 hours.", 4500);
+    }
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', function (e) {
+        const href = this.getAttribute('href');
+        if (href.length > 1) {
+          e.preventDefault();
+          document.querySelector(href).scrollIntoView({ behavior: 'smooth', block: 'start' });
+          // close mobile nav if open
+          if (!mobileNav.classList.contains('hidden')) mobileNav.classList.add('hidden');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
